@@ -9,7 +9,7 @@ last_name: Zhang
 contact_note: >
   xiao_is_npc@outlook.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Xiao Zhang is a computational linguist and postdoctoral researcher at Utrecht University, working on formal meaning,
+  Xiao Zhang is a computational linguist and postdoctoral researcher at the National Police Lab AI, Utrecht University, working on formal meaning,
   knowledge in language models, and game characters.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.

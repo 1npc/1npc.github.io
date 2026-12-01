@@ -12,6 +12,7 @@ profile:
     <p><strong>Xiao Zhang</strong> &nbsp;章潇</p>
     <p>Computational linguist</p>
     <p>Postdoctoral researcher</p>
+    <p>National Police Lab AI</p>
     <p>Utrecht University</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
@@ -77,6 +78,7 @@ I work on meaning in machines: giving it a form they can act on, and finding out
     <div class="timeline-when">2026 &ndash; now</div>
     <div class="timeline-what">
       <h3>Postdoctoral researcher &middot; <a href="https://www.uu.nl/en">Utrecht University</a></h3>
+      <p><a href="https://www.uu.nl/en/research/ai-labs/national-policelab-ai">National Police Lab AI</a>.</p>
     </div>
   </div>
   <div class="timeline-item">

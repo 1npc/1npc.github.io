@@ -4,7 +4,7 @@
     - name: Name
       value: Xiao Zhang (章潇)
     - name: Position
-      value: Postdoctoral researcher, Utrecht University
+      value: Postdoctoral researcher, <a href="https://www.uu.nl/en/research/ai-labs/national-policelab-ai">National Police Lab AI</a>, Utrecht University
     - name: Email
       value: xiao_is_npc@outlook.com
     - name: Website
