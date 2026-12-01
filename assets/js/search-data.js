@@ -114,8 +114,8 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_8/";
-            },},{id: "news-i-will-join-utrecht-university-as-a-postdoctoral-researcher-in-december-2026",
-          title: 'I will join Utrecht University as a postdoctoral researcher in December 2026.',
+            },},{id: "news-i-have-started-as-a-postdoctoral-researcher-at-utrecht-university",
+          title: 'I have started as a postdoctoral researcher at Utrecht University.',
           description: "",
           section: "News",},{
         id: 'social-email',
