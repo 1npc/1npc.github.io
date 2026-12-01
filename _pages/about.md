@@ -11,8 +11,8 @@ profile:
   more_info: >
     <p><strong>Xiao Zhang</strong> &nbsp;章潇</p>
     <p>Computational linguist</p>
-    <p>PhD candidate, University of Groningen</p>
-    <p>Incoming postdoc, Utrecht University</p>
+    <p>Postdoctoral researcher</p>
+    <p>Utrecht University</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -74,16 +74,16 @@ I work on meaning in machines: giving it a form they can act on, and finding out
 
 <div class="timeline">
   <div class="timeline-item">
-    <div class="timeline-when">Dec 2026 &ndash;</div>
+    <div class="timeline-when">2026 &ndash; now</div>
     <div class="timeline-what">
       <h3>Postdoctoral researcher &middot; <a href="https://www.uu.nl/en">Utrecht University</a></h3>
     </div>
   </div>
   <div class="timeline-item">
-    <div class="timeline-when">2022 &ndash; now</div>
+    <div class="timeline-when">2022 &ndash; 2026</div>
     <div class="timeline-what">
       <h3>PhD, Computational Linguistics &middot; <a href="https://www.rug.nl/">University of Groningen</a></h3>
-      <p>Supervised by <a href="https://www.rug.nl/staff/johan.bos/?lang=en">Johan Bos</a> and <a href="https://www.let.rug.nl/gosse/">Gosse Bouma</a>.</p>
+      <p>Supervised by <a href="https://www.rug.nl/staff/johan.bos/?lang=en">Johan Bos</a> and <a href="https://www.let.rug.nl/gosse/">Gosse Bouma</a>. Defence in February 2027.</p>
     </div>
   </div>
   <div class="timeline-item">

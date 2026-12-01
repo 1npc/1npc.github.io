@@ -4,9 +4,7 @@
     - name: Name
       value: Xiao Zhang (章潇)
     - name: Position
-      value: PhD candidate, Computational Linguistics, University of Groningen
-    - name: Next
-      value: Postdoctoral researcher, Utrecht University, from December 2026
+      value: Postdoctoral researcher, Utrecht University
     - name: Email
       value: xiao_is_npc@outlook.com
     - name: Website
@@ -19,7 +17,7 @@
   contents:
     - title: PhD, Computational Linguistics
       institution: University of Groningen, Groningen, The Netherlands
-      year: 2022 – now
+      year: 2022 – 2026
       description:
         - "Thesis <em>Structure as Evidence</em>, submitted; defence February 2027."
         - Supervised by Johan Bos and Gosse Bouma.
