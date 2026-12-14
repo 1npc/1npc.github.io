@@ -29,7 +29,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I study meaning in language models: how to give it a form that can be checked, and how to tell when a model gets it wrong. I started in semantic parsing, mapping text to formal meaning representations. I now ask the same questions of large language models in general, from what they know and how consistently they reason to whether they can stay in character in a game.
+I study meaning in language models: how to give it a form that can be checked, and how to tell when a model gets it wrong. I started in semantic parsing, mapping text to formal meaning representations. I now ask the same questions of large language models in general, from what they know and how consistently they reason to whether they can stay in character in a game. At the National Police Lab AI, I turn scattered, multilingual crime reporting into structured case records that the police can use.
 
 ## Research
 
@@ -80,7 +80,7 @@ I study meaning in language models: how to give it a form that can be checked, a
     <div class="timeline-when">2026 &ndash; now</div>
     <div class="timeline-what">
       <h3>Postdoctoral researcher &middot; <a href="https://www.uu.nl/en">Utrecht University</a></h3>
-      <p><a href="https://www.uu.nl/en/research/ai-labs/national-policelab-ai">National Police Lab AI</a>.</p>
+      <p><a href="https://www.uu.nl/en/research/ai-labs/national-policelab-ai">National Police Lab AI</a>, with <a href="https://www.florisbex.com/">Floris Bex</a> and <a href="https://www.uu.nl/staff/AGatt">Albert Gatt</a>. Information extraction from multilingual crime news, with small language models that run on police hardware.</p>
     </div>
   </div>
   <div class="timeline-item">
