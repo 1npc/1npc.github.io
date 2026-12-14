@@ -131,6 +131,14 @@ html[data-theme="dark"] {
   }
 }
 
+// The opening paragraph is the one thing every visitor reads. Set it a step
+// larger than the sections below.
+.about-main > article > p:first-child {
+  margin-bottom: 0.4rem;
+  font-size: 1.08rem;
+  line-height: 1.6;
+}
+
 /*******************************************************************************
  * Research threads — no boxes. The current focus sits beside its figure; the
  * other two threads sit as a pair beneath it, separated by whitespace and the
@@ -239,6 +247,16 @@ html[data-theme="dark"] {
   }
 }
 
+// Quiet pointer from the research threads to the full list.
+.about-main > article p.research-more {
+  margin: 1.1rem 0 0;
+  font-size: 0.88rem;
+
+  a::after {
+    content: " \2192";
+  }
+}
+
 /*******************************************************************************
  * Timeline — no rules, just alignment and colour
  ******************************************************************************/
@@ -312,6 +330,21 @@ html[data-theme="dark"] {
   }
 }
 
+// On the homepage the dates of News, Latest posts and Background share one
+// column, so the three lists read as a single ledger. The includes set the
+// width inline (20%), hence the !important.
+.about-main {
+  .news,
+  .latest-posts {
+    table.table th {
+      width: 7.5rem !important;
+      padding-right: 1rem;
+      font-size: 0.83rem;
+      line-height: 1.65;
+    }
+  }
+}
+
 /*******************************************************************************
  * Portrait
  ******************************************************************************/
@@ -338,6 +371,16 @@ html[data-theme="dark"] {
     strong {
       color: var(--global-text-color);
       font-weight: 600;
+    }
+
+    // Affiliation links stay as quiet as the caption until hovered.
+    a {
+      color: inherit;
+      text-decoration: none;
+
+      &:hover {
+        color: var(--x-accent);
+      }
     }
   }
 }

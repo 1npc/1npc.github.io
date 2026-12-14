@@ -12,8 +12,8 @@ profile:
     <p><strong>Xiao Zhang</strong> &nbsp;章潇</p>
     <p>Computational linguist</p>
     <p>Postdoctoral researcher</p>
-    <p>National Police Lab AI</p>
-    <p>Utrecht University</p>
+    <p><a href="https://www.uu.nl/en/research/ai-labs/national-policelab-ai">National Police Lab AI</a></p>
+    <p><a href="https://www.uu.nl/en">Utrecht University</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -29,7 +29,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I work on meaning in machines: giving it a form they can act on, and finding out when they get it wrong. The work began in computational semantics, grew into the question of what large language models actually know, and has lately turned toward the characters that live in games.
+I study meaning in language models: how to give it a form that can be checked, and how to tell when a model gets it wrong. I started in semantic parsing, mapping text to formal meaning representations. I now ask the same questions of large language models in general, from what they know and how consistently they reason to whether they can stay in character in a game.
 
 ## Research
 
@@ -69,6 +69,8 @@ I work on meaning in machines: giving it a form they can act on, and finding out
   </div>
 </div>
 
+<p class="research-more"><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+
 <!-- lists -->
 
 ## Background
@@ -105,8 +107,6 @@ I work on meaning in machines: giving it a form they can act on, and finding out
 
 ## What I want to build
 
-Characters that hold up: that remember what you did three hours ago, keep their personality when a player leans on it, and know what is true in a world that keeps moving. Getting there will take state-aware reasoning, inference light enough for a player's own machine, and memory that keeps both secrets and goals.
+Language models that can be held to what they say: that keep track of state, stay consistent when pushed, and know what is true in a world that keeps changing. Game characters are my favourite test, because players find every seam. In the longer run I would like structured world models and language models to stop being treated as rival approaches.
 
-Longer term, I want structured world models and language models to stop being rival approaches. Games are where that will be settled, because players find every seam.
-
-I am always glad to hear from people working on intelligent characters, player-facing agents, or neuro-symbolic language systems, in academia or industry.
+I am always glad to hear from people working on language model evaluation, neuro-symbolic systems or intelligent characters, in academia or industry. The best way to reach me is <a href="mailto:{{ site.data.socials.email }}">email</a>.
