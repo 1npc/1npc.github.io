@@ -80,7 +80,7 @@ I study meaning in language models: how to give it a form that can be checked, a
     <div class="timeline-when">2026 &ndash; now</div>
     <div class="timeline-what">
       <h3>Postdoctoral researcher &middot; <a href="https://www.uu.nl/en">Utrecht University</a></h3>
-      <p><a href="https://www.uu.nl/en/research/ai-labs/national-policelab-ai">National Police Lab AI</a>, with <a href="https://www.florisbex.com/">Floris Bex</a>, <a href="https://www.uu.nl/staff/AGatt">Albert Gatt</a> and <a href="https://www.tudelft.nl/en/staff/j.p.mense/">Jelte Mense</a> (TU Delft). Information extraction from multilingual crime news, with small language models that run on police hardware.</p>
+      <p><a href="https://www.uu.nl/en/research/ai-labs/national-policelab-ai">National Police Lab AI</a> and the <a href="https://uu-nlp.github.io/">NLP group</a>, with <a href="https://www.florisbex.com/">Floris Bex</a>, <a href="https://www.uu.nl/staff/AGatt">Albert Gatt</a> and <a href="https://www.tudelft.nl/en/staff/j.p.mense/">Jelte Mense</a> (TU Delft). Information extraction from multilingual crime news, with small language models that run on police hardware.</p>
     </div>
   </div>
   <div class="timeline-item">
