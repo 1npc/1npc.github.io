@@ -40,9 +40,10 @@ I study meaning in language models: how to give it a form that can be checked, a
     </a>
     <div class="research-body">
       <h3>NPCBank, the Non-Player Character Bank</h3>
-      <p>Between a model that talks and a character that lives, the distance is still wide. I built NPCBank to measure it: every case states what a reply must change and what it must preserve, with the evidence for both open to inspection.</p>
+      <p>Between a model that talks and a character that lives, the distance is still wide. I built NPCBank to measure it: every case states what a reply must change and what it must preserve, with the evidence for both open to inspection. The paper will appear at ICLR 2027.</p>
       <div class="post-links">
         <a href="https://npcbank.org">npcbank.org &#8599;</a>
+        <a href="https://arxiv.org/abs/2612.28679">Paper &#8599;</a>
         <a href="https://npcbank.org/blog-introducing-npcbank.html">Read the introduction &#8599;</a>
         <a href="{{ '/blog/2026/curse-of-knowledge-in-role-play/' | relative_url }}">The curse of knowledge</a>
       </div>
