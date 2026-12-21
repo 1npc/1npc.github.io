@@ -117,6 +117,9 @@ ninja.data = [{
             },},{id: "news-i-have-started-as-a-postdoctoral-researcher-at-utrecht-university",
           title: 'I have started as a postdoctoral researcher at Utrecht University.',
           description: "",
+          section: "News",},{id: "news-npcbank-our-benchmark-and-ecosystem-for-language-model-game-characters-has-been-accepted-at-iclr-2027-the-paper-is-on-arxiv",
+          title: 'NPCBank, our benchmark and ecosystem for language-model game characters, has been accepted at...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
