@@ -53,7 +53,7 @@ I study meaning in language models: how to give it a form that can be checked, a
     <h3>What models know</h3>
     <p>Whether large language models can operate on knowledge rather than merely recognise it: ontologies, systematic coverage, retrieval, and reasoning that stays consistent.</p>
     <ul class="research-works">
-      <li><a href="https://arxiv.org/abs/2505.11031">OntoURL</a> <span>Journal of Web Semantics</span></li>
+      <li><a href="https://doi.org/10.1016/j.websem.2026.100886">OntoURL</a> <span>Journal of Web Semantics 2026</span></li>
       <li><a href="https://aclanthology.org/2026.findings-acl.548/">KnowledgeBerg</a> <span>Findings of ACL 2026</span></li>
       <li><a href="https://arxiv.org/abs/2503.02670">Reasoning consistency</a> <span>AACL-IJCNLP 2026</span></li>
     </ul>
